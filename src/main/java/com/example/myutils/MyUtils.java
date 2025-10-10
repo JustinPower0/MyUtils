@@ -1,8 +1,9 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-
 package com.example.myutils;
+
+import java.util.Scanner;
 
 public class MyUtils {
 
@@ -12,21 +13,46 @@ public class MyUtils {
     }
 
     public static boolean esPrimer(int n) {
-        if (n <= 1) return false;
+        if (n <= 1) {
+            return false;
+        }
         for (int i = 2; i <= Math.sqrt(n); i++) {
-            if (n % i == 0) return false;
+            if (n % i == 0) {
+                return false;
+            }
         }
         return true;
     }
-    
-    //Hola este es un comentario en nuestro codigo todo sigue correcto de momento
 
+    //Hola este es un comentario en nuestro codigo todo sigue correcto de momento
     public static long factorial(int n) {
-        if (n < 0) throw new IllegalArgumentException("n ha de ser >= 0");
+        if (n < 0) {
+            throw new IllegalArgumentException("n ha de ser >= 0");
+        }
         long res = 1;
-        for (int i = 2; i <= n; i++) res *= i;
+        for (int i = 2; i <= n; i++) {
+            res *= i;
+        }
         return res;
         // Recursivament és més elegant pero així és millor. Comentari afegit per fer justificar un commit
-    }
-}
 
+    }
+
+    public static String invertirCadena(String cadena) {
+
+        String invertido = "";
+
+        for (int i = cadena.length() - 1; i >= 0; i--) {  //metodo para invertir la cadena la cual la reciva resta  cada caracter y lo guarda alreves en una variable invertido
+
+            invertido += cadena.charAt(i);
+
+        }
+
+        return invertido;
+
+    }
+
+
+    
+
+}

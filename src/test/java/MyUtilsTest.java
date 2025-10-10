@@ -15,7 +15,7 @@ public class MyUtilsTest {
         assertFalse(MyUtils.esTraspas(2019));
         assertTrue(MyUtils.esTraspas(2000));
         assertFalse(MyUtils.esTraspas(1900));
-        
+
     }
 
     @Test
@@ -38,4 +38,13 @@ public class MyUtilsTest {
     void testFactorialNegatiu() {
         assertThrows(IllegalArgumentException.class, () -> MyUtils.factorial(-1));
     }
+
+    @Test
+    void testInvertirCadena() {
+        assertEquals("aloh", MyUtils.invertirCadena("hola"));
+        assertEquals("54321", MyUtils.invertirCadena("12345"));
+        assertEquals("avaJ", MyUtils.invertirCadena("Java"));
+        assertEquals("", MyUtils.invertirCadena(""));
+    }
+
 }
