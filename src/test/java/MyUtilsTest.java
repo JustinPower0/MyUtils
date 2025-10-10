@@ -46,5 +46,13 @@ public class MyUtilsTest {
         assertEquals("avaJ", MyUtils.invertirCadena("Java"));
         assertEquals("", MyUtils.invertirCadena(""));
     }
+    
+       @Test
+    void testExtraerMayor() {
+        assertEquals(9, MyUtils.extraerMayor(new int[]{1, 5, 3, 9}));
+        assertEquals(7, MyUtils.extraerMayor(new int[]{7, 7, 7}));
+        assertEquals(0, MyUtils.extraerMayor(new int[]{0, 0, 0}));
+        assertEquals(100, MyUtils.extraerMayor(new int[]{-10, 0, 100, 50}));
+    }
 
 }

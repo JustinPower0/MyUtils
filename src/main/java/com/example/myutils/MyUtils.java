@@ -52,7 +52,16 @@ public class MyUtils {
 
     }
 
+    public static int extraerMayor(int num[]) {
 
-    
+        int mayor = 0;
+
+        for (int i = 0; i < num.length; i++) {
+            if (num[i] > mayor) {   //comparamos si  i de num es mayor que 0 pues guardamos i en mayor
+                mayor = num[i];
+            }
+        }
+        return mayor;
+    }
 
 }
