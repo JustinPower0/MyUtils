@@ -54,5 +54,15 @@ public class MyUtilsTest {
         assertEquals(0, MyUtils.extraerMayor(new int[]{0, 0, 0}));
         assertEquals(100, MyUtils.extraerMayor(new int[]{-10, 0, 100, 50}));
     }
+    
+    
+        @Test
+    void testSumarDigito() {
+        assertEquals(6, MyUtils.sumarDigito(123));
+        assertEquals(2, MyUtils.sumarDigito(11));
+        assertEquals(0, MyUtils.sumarDigito(0));
+        assertEquals(30, MyUtils.sumarDigito(9876));
+    }
+
 
 }

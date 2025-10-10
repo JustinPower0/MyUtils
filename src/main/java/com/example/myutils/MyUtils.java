@@ -64,4 +64,16 @@ public class MyUtils {
         return mayor;
     }
 
+    public static int sumarDigito(int numero) {
+        int suma = 0;
+
+        while (numero > 0) {
+            int digito = numero % 10; // toma el último dígito
+            suma += digito;           // lo suma
+            numero /= 10;             // elimina el último dígito
+        }
+        return suma;
+    }
+    
+
 }
