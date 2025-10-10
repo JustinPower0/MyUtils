@@ -75,5 +75,28 @@ public class MyUtils {
         return suma;
     }
     
+    
+    
+        public static int primerPrimo(int numero) {
+        int candidato = numero + 1; // empezamos por el siguiente número
+
+        // seguimos buscando hasta encontrar un primo
+        while (true) {
+            boolean primo = true; // asumimos que el número es primo
+
+            // revisamos si candidato tiene divisores distintos de 1 y él mismo
+            for (int i = 2; i <= candidato / 2; i++) {
+                if (candidato % i == 0) {
+                    primo = false; // no es primo
+                    break; // ya sabemos que no es primo, no hace falta seguir
+                }
+            }
+            if (primo) {
+                return candidato; // encontramos el primo, lo devolvemos
+            }
+
+            candidato++; // probamos con el siguiente número
+        }
+    }
 
 }

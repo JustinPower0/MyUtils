@@ -64,5 +64,13 @@ public class MyUtilsTest {
         assertEquals(30, MyUtils.sumarDigito(9876));
     }
 
+        @Test
+    void testPrimerPrimo() {
+        assertEquals(23, MyUtils.primerPrimo(20));
+        assertEquals(11, MyUtils.primerPrimo(7));
+        assertEquals(2, MyUtils.primerPrimo(0));
+        assertEquals(31, MyUtils.primerPrimo(29));
+    }
+
 
 }
