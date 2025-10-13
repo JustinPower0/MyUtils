@@ -74,9 +74,19 @@ public class MyUtils {
         }
         return suma;
     }
-    
-    
-    
-  
+      
+       public static int properPrimer(int numero) {
+        for (int n = numero + 1; ; n++) {
+            boolean esPrimo = true;
+            if (n < 2) continue;
+            for (int i = 2; i <= Math.sqrt(n); i++) {
+                if (n % i == 0) {
+                    esPrimo = false;
+                    break;
+                }
+            }
+            if (esPrimo) return n;
+        }
+    } 
 
 }

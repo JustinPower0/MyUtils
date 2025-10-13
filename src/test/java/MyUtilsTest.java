@@ -46,17 +46,16 @@ public class MyUtilsTest {
         assertEquals("avaJ", MyUtils.invertirCadena("Java"));
         assertEquals("", MyUtils.invertirCadena(""));
     }
-    
-       @Test
+
+    @Test
     void testExtraerMayor() {
         assertEquals(9, MyUtils.extraerMayor(new int[]{1, 5, 3, 9}));
         assertEquals(7, MyUtils.extraerMayor(new int[]{7, 7, 7}));
         assertEquals(0, MyUtils.extraerMayor(new int[]{0, 0, 0}));
         assertEquals(100, MyUtils.extraerMayor(new int[]{-10, 0, 100, 50}));
     }
-    
-    
-        @Test
+
+    @Test
     void testSumarDigito() {
         assertEquals(6, MyUtils.sumarDigito(123));
         assertEquals(2, MyUtils.sumarDigito(11));
@@ -65,6 +64,16 @@ public class MyUtilsTest {
     }
 
 
-
+    @Test
+    void testProperPrimer() {
+        assertEquals(23, MyUtils.properPrimer(20));
+        assertEquals(3, MyUtils.properPrimer(2));
+        assertEquals(5, MyUtils.properPrimer(3));
+        assertEquals(11, MyUtils.properPrimer(10));
+        assertEquals(13, MyUtils.properPrimer(11));
+        assertEquals(31, MyUtils.properPrimer(29));
+        assertEquals(2, MyUtils.properPrimer(0));
+        assertEquals(2, MyUtils.properPrimer(-5));
+    }
 
 }
